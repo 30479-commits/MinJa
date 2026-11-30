@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงานและโครงงาน | Portfolio มินทร์ฐิตา ภัทรอัมรานนท์</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{colors:{navy:{DEFAULT:'#14274e',light:'#394867',soft:'#eef2f9'},gold:'#c9a227'},fontFamily:{sans:['Sarabun','sans-serif'],head:['Prompt','sans-serif']}}}}</script>
+</head>
+<body class="font-sans text-slate-700 bg-white">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-head font-semibold text-navy text-lg">มินทร์ฐิตา <span class="text-gold">Portfolio</span></a>
+    <nav class="hidden md:flex gap-1"><a href="index.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">หน้าแรก</a><a href="about.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">ประวัติ</a><a href="projects.html" class="px-3 py-2 text-sm font-medium border-b-2 border-navy text-navy">ผลงาน</a><a href="activities.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">กิจกรรม & เกียรติบัตร</a><a href="contact.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden p-2 text-navy" aria-label="เปิดเมนู">☰</button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white"><a href="index.html" class="block px-4 py-3 text-slate-700">หน้าแรก</a><a href="about.html" class="block px-4 py-3 text-slate-700">ประวัติ</a><a href="projects.html" class="block px-4 py-3 bg-navy text-white">ผลงาน</a><a href="activities.html" class="block px-4 py-3 text-slate-700">กิจกรรม & เกียรติบัตร</a><a href="contact.html" class="block px-4 py-3 text-slate-700">ติดต่อ</a></nav>
+</header>
+<main>
+<section class="max-w-6xl mx-auto px-4 pt-14">
+ <h1 class="font-head font-bold text-navy text-3xl">ผลงานและโครงงาน</h1>
+ <div class="flex flex-wrap gap-2 mt-6"><button class="filter-btn px-4 py-2 rounded-full text-sm border border-navy bg-navy text-white" data-filter="ทั้งหมด">ทั้งหมด</button><button class="filter-btn px-4 py-2 rounded-full text-sm border border-navy text-navy" data-filter="วิชาการ">วิชาการ</button><button class="filter-btn px-4 py-2 rounded-full text-sm border border-navy text-navy" data-filter="กิจกรรม/สร้างสรรค์">กิจกรรม/สร้างสรรค์</button></div>
+ <div class="grid gap-6 mt-8 sm:grid-cols-2 lg:grid-cols-3" id="grid"><button type="button" class="proj-card text-left bg-white rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg transition" data-cat="วิชาการ" data-title="ระบบตรวจวัดคุณภาพน้ำอัจฉริยะ" data-sub="ชนะเลิศ โครงงานวิทยาศาสตร์ระดับเขตพื้นที่" data-desc="โครงงานวิทยาศาสตร์ ม.5 พัฒนาเซนเซอร์ราคาประหยัดวัดค่า pH และความขุ่นของน้ำในคลองชุมชน ส่งข้อมูลขึ้นแอปมือถือแบบเรียลไทม์ ทดสอบใช้งานจริง 3 เดือน">
+<!-- เปลี่ยนเป็นรูปปกผลงาน 1: images/project1.jpg -->
+<img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=700&q=80" alt="ระบบตรวจวัดคุณภาพน้ำอัจฉริยะ" class="w-full aspect-video object-cover" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'">
+<div class="p-4"><span class="text-xs font-medium text-gold">วิชาการ</span><h3 class="font-head font-medium text-navy mt-1">ระบบตรวจวัดคุณภาพน้ำอัจฉริยะ</h3><p class="text-sm text-slate-500 mt-1">ชนะเลิศ โครงงานวิทยาศาสตร์ระดับเขตพื้นที่</p><span class="inline-block mt-3 text-sm text-navy font-medium">ดูรายละเอียด</span></div>
+</button><button type="button" class="proj-card text-left bg-white rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg transition" data-cat="วิชาการ" data-title="แอปจัดการขยะในโรงเรียน" data-sub="พัฒนาด้วย Flutter + Firebase" data-desc="แอปให้นักเรียนสะสมแต้มจากการคัดแยกขยะ มีผู้ใช้งานจริงกว่า 400 คนในโรงเรียน และลดปริมาณขยะรวมลง 18% ภายใน 1 ภาคเรียน">
+<!-- เปลี่ยนเป็นรูปปกผลงาน 2: images/project2.jpg -->
+<img src="https://images.unsplash.com/photo-498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=80" alt="แอปจัดการขยะในโรงเรียน" class="w-full aspect-video object-cover" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'">
+<div class="p-4"><span class="text-xs font-medium text-gold">วิชาการ</span><h3 class="font-head font-medium text-navy mt-1">แอปจัดการขยะในโรงเรียน</h3><p class="text-sm text-slate-500 mt-1">พัฒนาด้วย Flutter + Firebase</p><span class="inline-block mt-3 text-sm text-navy font-medium">ดูรายละเอียด</span></div>
+</button><button type="button" class="proj-card text-left bg-white rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg transition" data-cat="วิชาการ" data-title="วิเคราะห์ข้อมูล PM2.5 ภาคเหนือ" data-sub="โครงงานสถิติและวิเคราะห์ข้อมูล" data-desc="รวบรวมข้อมูลฝุ่น PM2.5 ย้อนหลัง 5 ปี สร้างแดชบอร์ดด้วย Python และเสนอแนวทางเตือนภัยล่วงหน้าให้ชุมชน">
+<!-- เปลี่ยนเป็นรูปปกผลงาน 3: images/project3.jpg -->
+<img src="https://images.unsplash.com/photo-551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80" alt="วิเคราะห์ข้อมูล PM2.5 ภาคเหนือ" class="w-full aspect-video object-cover" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'">
+<div class="p-4"><span class="text-xs font-medium text-gold">วิชาการ</span><h3 class="font-head font-medium text-navy mt-1">วิเคราะห์ข้อมูล PM2.5 ภาคเหนือ</h3><p class="text-sm text-slate-500 mt-1">โครงงานสถิติและวิเคราะห์ข้อมูล</p><span class="inline-block mt-3 text-sm text-navy font-medium">ดูรายละเอียด</span></div>
+</button><button type="button" class="proj-card text-left bg-white rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg transition" data-cat="กิจกรรม/สร้างสรรค์" data-title="ภาพวาดดิจิทัลชุด “เมืองในฝัน”" data-sub="ผลงานศิลปะร่วมงานนิทรรศการโรงเรียน" data-desc="ชุดภาพประกอบ 6 ภาพ นำเสนอเมืองอนาคตที่อยู่ร่วมกับธรรมชาติ จัดแสดงในงานนิทรรศการวันวิชาการ">
+<!-- เปลี่ยนเป็นรูปปกผลงาน 4: images/project4.jpg -->
+<img src="https://images.unsplash.com/photo-513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80" alt="ภาพวาดดิจิทัลชุด “เมืองในฝัน”" class="w-full aspect-video object-cover" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'">
+<div class="p-4"><span class="text-xs font-medium text-gold">กิจกรรม/สร้างสรรค์</span><h3 class="font-head font-medium text-navy mt-1">ภาพวาดดิจิทัลชุด “เมืองในฝัน”</h3><p class="text-sm text-slate-500 mt-1">ผลงานศิลปะร่วมงานนิทรรศการโรงเรียน</p><span class="inline-block mt-3 text-sm text-navy font-medium">ดูรายละเอียด</span></div>
+</button><button type="button" class="proj-card text-left bg-white rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg transition" data-cat="กิจกรรม/สร้างสรรค์" data-title="โครงการสวนผักชุมชนรักษ์โลก" data-sub="กิจกรรมจิตอาสา หัวหน้าโครงการ" data-desc="นำทีมนักเรียน 25 คนปรับพื้นที่ว่างเป็นสวนผักให้ชุมชน ผลผลิตแบ่งปันให้ผู้สูงอายุในละแวกโรงเรียน">
+<!-- เปลี่ยนเป็นรูปปกผลงาน 5: images/project5.jpg -->
+<img src="https://images.unsplash.com/photo-542601906990-b4d3fb778b09?auto=format&fit=crop&w=700&q=80" alt="โครงการสวนผักชุมชนรักษ์โลก" class="w-full aspect-video object-cover" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'">
+<div class="p-4"><span class="text-xs font-medium text-gold">กิจกรรม/สร้างสรรค์</span><h3 class="font-head font-medium text-navy mt-1">โครงการสวนผักชุมชนรักษ์โลก</h3><p class="text-sm text-slate-500 mt-1">กิจกรรมจิตอาสา หัวหน้าโครงการ</p><span class="inline-block mt-3 text-sm text-navy font-medium">ดูรายละเอียด</span></div>
+</button><button type="button" class="proj-card text-left bg-white rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg transition" data-cat="กิจกรรม/สร้างสรรค์" data-title="วิดีโอสารคดีสั้น “ตลาดเก่าเล่าเรื่อง”" data-sub="เข้ารอบ 10 ทีมสุดท้ายประกวดภาพยนตร์สั้น" data-desc="ถ่ายทำ ตัดต่อ และเขียนบทสารคดีความยาว 8 นาที เกี่ยวกับตลาดเก่าในจังหวัด เข้ารอบ 10 ทีมสุดท้ายจาก 120 ทีม">
+<!-- เปลี่ยนเป็นรูปปกผลงาน 6: images/project6.jpg -->
+<img src="https://images.unsplash.com/photo-492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=80" alt="วิดีโอสารคดีสั้น “ตลาดเก่าเล่าเรื่อง”" class="w-full aspect-video object-cover" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'">
+<div class="p-4"><span class="text-xs font-medium text-gold">กิจกรรม/สร้างสรรค์</span><h3 class="font-head font-medium text-navy mt-1">วิดีโอสารคดีสั้น “ตลาดเก่าเล่าเรื่อง”</h3><p class="text-sm text-slate-500 mt-1">เข้ารอบ 10 ทีมสุดท้ายประกวดภาพยนตร์สั้น</p><span class="inline-block mt-3 text-sm text-navy font-medium">ดูรายละเอียด</span></div>
+</button></div>
+</section>
+<!-- Modal -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/70 p-4 overflow-y-auto" role="dialog" aria-modal="true">
+ <div class="bg-white rounded-2xl max-w-3xl mx-auto my-8 overflow-hidden relative">
+  <button id="mClose" class="absolute top-3 right-3 bg-white/90 rounded-full w-9 h-9 text-navy text-xl" aria-label="ปิด">×</button>
+  <!-- รูปใหญ่ใน Modal ใช้รูปเดียวกับการ์ดผลงานที่คลิก (เปลี่ยนที่การ์ดแล้วรูปใน Modal จะเปลี่ยนตามอัตโนมัติ) -->
+  <img id="mImg" src="" alt="" class="w-full aspect-video object-cover">
+  <div class="p-6"><p id="mSub" class="text-sm text-gold font-medium"></p><h2 id="mTitle" class="font-head font-semibold text-navy text-2xl mt-1"></h2><p id="mDesc" class="mt-4 leading-relaxed"></p></div>
+ </div>
+</div>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy text-slate-300 mt-20">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid gap-6 md:grid-cols-3 text-sm">
+    <div><p class="font-head text-white text-lg">มินทร์ฐิตา ภัทรอัมรานนท์</p><p class="mt-2">นักเรียนชั้น ม.6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>เป้าหมาย: คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</p></div>
+    <div><p class="text-white font-medium">เมนู</p><div class="mt-2 flex flex-col gap-1"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">ประวัติ</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม & เกียรติบัตร</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></div></div>
+    <div><p class="text-white font-medium">ติดต่อ</p><p class="mt-2">mintita.s@example.com<br>081-234-5678</p></div>
+  </div>
+  <p class="text-center text-xs py-4 border-t border-white/10">© 2026 มินทร์ฐิตา ภัทรอัมรานนท์ · Portfolio สำหรับ TCAS รอบที่ 1</p>
+</footer>
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+
+const cards=[...document.querySelectorAll('.proj-card')],m=document.getElementById('modal');
+document.querySelectorAll('.filter-btn').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.filter-btn').forEach(x=>{x.classList.remove('bg-navy','text-white');x.classList.add('text-navy')});
+  b.classList.add('bg-navy','text-white');b.classList.remove('text-navy');
+  cards.forEach(c=>c.classList.toggle('hidden',b.dataset.filter!=='ทั้งหมด'&&c.dataset.cat!==b.dataset.filter));
+}));
+cards.forEach(c=>c.addEventListener('click',()=>{
+  const i=c.querySelector('img');
+  mImg.src=i.src;mImg.alt=i.alt;mTitle.textContent=c.dataset.title;mSub.textContent=c.dataset.sub;mDesc.textContent=c.dataset.desc;
+  m.classList.remove('hidden');document.body.style.overflow='hidden';
+}));
+const closeM=()=>{m.classList.add('hidden');document.body.style.overflow=''};
+mClose.addEventListener('click',closeM);
+m.addEventListener('click',e=>{if(e.target===m)closeM()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
+
+</script>
+</body>
+</html>

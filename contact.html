@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | Portfolio มินทร์ฐิตา ภัทรอัมรานนท์</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{colors:{navy:{DEFAULT:'#14274e',light:'#394867',soft:'#eef2f9'},gold:'#c9a227'},fontFamily:{sans:['Sarabun','sans-serif'],head:['Prompt','sans-serif']}}}}</script>
+</head>
+<body class="font-sans text-slate-700 bg-white">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-head font-semibold text-navy text-lg">มินทร์ฐิตา <span class="text-gold">Portfolio</span></a>
+    <nav class="hidden md:flex gap-1"><a href="index.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">หน้าแรก</a><a href="about.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">ประวัติ</a><a href="projects.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">ผลงาน</a><a href="activities.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">กิจกรรม & เกียรติบัตร</a><a href="contact.html" class="px-3 py-2 text-sm font-medium border-b-2 border-navy text-navy">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden p-2 text-navy" aria-label="เปิดเมนู">☰</button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white"><a href="index.html" class="block px-4 py-3 text-slate-700">หน้าแรก</a><a href="about.html" class="block px-4 py-3 text-slate-700">ประวัติ</a><a href="projects.html" class="block px-4 py-3 text-slate-700">ผลงาน</a><a href="activities.html" class="block px-4 py-3 text-slate-700">กิจกรรม & เกียรติบัตร</a><a href="contact.html" class="block px-4 py-3 bg-navy text-white">ติดต่อ</a></nav>
+</header>
+<main>
+<section class="max-w-6xl mx-auto px-4 pt-14">
+ <h1 class="font-head font-bold text-navy text-3xl">ติดต่อฉัน</h1>
+ <div class="grid md:grid-cols-2 gap-10 mt-8">
+  <div>
+   <ul class="space-y-3">
+    <li>📧 <b>อีเมล:</b> <a class="text-navy underline" href="mailto:mintita.s@example.com">mintita.s@example.com</a></li>
+    <li>📞 <b>โทรศัพท์:</b> 081-234-5678</li>
+    <li>💬 <b>Line:</b> @mintita</li>
+    <li>📷 <b>Instagram:</b> @mintita.s</li>
+   </ul>
+   <div class="grid grid-cols-2 gap-4 mt-8 max-w-sm">
+    <div><!-- เปลี่ยนเป็น QR Code Line ของคุณ: images/qr-line.png -->
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~mintita" alt="QR Code Line" class="w-full aspect-square object-contain bg-white border border-slate-200 rounded-xl p-2" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm text-center mt-1">Line</p></div>
+    <div><!-- เปลี่ยนเป็น QR Code Instagram ของคุณ: images/qr-instagram.png -->
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://instagram.com/mintita.s" alt="QR Code Instagram" class="w-full aspect-square object-contain bg-white border border-slate-200 rounded-xl p-2" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm text-center mt-1">Instagram</p></div>
+   </div>
+  </div>
+  <form id="cf" class="bg-navy-soft rounded-2xl p-6 space-y-4">
+   <div><label for="n" class="block text-sm font-medium text-navy">ชื่อ</label><input id="n" required class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-navy"></div>
+   <div><label for="e" class="block text-sm font-medium text-navy">อีเมล</label><input id="e" type="email" required class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-navy"></div>
+   <div><label for="m" class="block text-sm font-medium text-navy">ข้อความ</label><textarea id="m" rows="5" required class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-navy"></textarea></div>
+   <button class="bg-navy text-white px-6 py-3 rounded-lg font-medium hover:bg-navy-light">ส่งข้อความ</button>
+   <p id="ok" class="hidden text-green-700 text-sm">ส่งข้อความเรียบร้อยแล้ว ขอบคุณที่ติดต่อมา</p>
+  </form>
+ </div>
+</section>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy text-slate-300 mt-20">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid gap-6 md:grid-cols-3 text-sm">
+    <div><p class="font-head text-white text-lg">มินทร์ฐิตา ภัทรอัมรานนท์</p><p class="mt-2">นักเรียนชั้น ม.6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>เป้าหมาย: คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</p></div>
+    <div><p class="text-white font-medium">เมนู</p><div class="mt-2 flex flex-col gap-1"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">ประวัติ</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม & เกียรติบัตร</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></div></div>
+    <div><p class="text-white font-medium">ติดต่อ</p><p class="mt-2">mintita.s@example.com<br>081-234-5678</p></div>
+  </div>
+  <p class="text-center text-xs py-4 border-t border-white/10">© 2026 มินทร์ฐิตา ภัทรอัมรานนท์ · Portfolio สำหรับ TCAS รอบที่ 1</p>
+</footer>
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+
+cf.addEventListener('submit',e=>{e.preventDefault();/* ต่อ Formspree/EmailJS ตรงนี้เพื่อส่งอีเมลจริง */cf.reset();ok.classList.remove('hidden')});
+
+</script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กิจกรรมและเกียรติบัตร | Portfolio มินทร์ฐิตา ภัทรอัมรานนท์</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{colors:{navy:{DEFAULT:'#14274e',light:'#394867',soft:'#eef2f9'},gold:'#c9a227'},fontFamily:{sans:['Sarabun','sans-serif'],head:['Prompt','sans-serif']}}}}</script>
+</head>
+<body class="font-sans text-slate-700 bg-white">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+    <a href="index.html" class="font-head font-semibold text-navy text-lg">มินทร์ฐิตา <span class="text-gold">Portfolio</span></a>
+    <nav class="hidden md:flex gap-1"><a href="index.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">หน้าแรก</a><a href="about.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">ประวัติ</a><a href="projects.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">ผลงาน</a><a href="activities.html" class="px-3 py-2 text-sm font-medium border-b-2 border-navy text-navy">กิจกรรม & เกียรติบัตร</a><a href="contact.html" class="px-3 py-2 text-sm font-medium border-b-2 border-transparent text-slate-500 hover:text-navy">ติดต่อ</a></nav>
+    <button id="menuBtn" class="md:hidden p-2 text-navy" aria-label="เปิดเมนู">☰</button>
+  </div>
+  <nav id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white"><a href="index.html" class="block px-4 py-3 text-slate-700">หน้าแรก</a><a href="about.html" class="block px-4 py-3 text-slate-700">ประวัติ</a><a href="projects.html" class="block px-4 py-3 text-slate-700">ผลงาน</a><a href="activities.html" class="block px-4 py-3 bg-navy text-white">กิจกรรม & เกียรติบัตร</a><a href="contact.html" class="block px-4 py-3 text-slate-700">ติดต่อ</a></nav>
+</header>
+<main>
+<section class="max-w-6xl mx-auto px-4 pt-14">
+ <h1 class="font-head font-bold text-navy text-3xl">กิจกรรมและเกียรติบัตร</h1>
+ <h2 class="font-head font-semibold text-navy text-xl mt-10">แกลเลอรีกิจกรรม</h2>
+ <div class="grid gap-6 mt-5 sm:grid-cols-2 lg:grid-cols-3"><div><!-- เปลี่ยนเป็นรูปกิจกรรม 1: images/activity1.jpg -->
+<img src="https://images.unsplash.com/photo-559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="จิตอาสาพัฒนาชุมชน" class="lb w-full aspect-video object-cover rounded-xl cursor-zoom-in hover:opacity-90" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm mt-2">จิตอาสาพัฒนาชุมชน</p></div><div><!-- เปลี่ยนเป็นรูปกิจกรรม 2: images/activity2.jpg -->
+<img src="https://images.unsplash.com/photo-529156069898-49953e39b3ac?auto=format&fit=crop&w=800&q=80" alt="ค่ายวิทยาศาสตร์ภาคฤดูร้อน" class="lb w-full aspect-video object-cover rounded-xl cursor-zoom-in hover:opacity-90" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm mt-2">ค่ายวิทยาศาสตร์ภาคฤดูร้อน</p></div><div><!-- เปลี่ยนเป็นรูปกิจกรรม 3: images/activity3.jpg -->
+<img src="https://images.unsplash.com/photo-517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80" alt="อบรมการเขียนโปรแกรม" class="lb w-full aspect-video object-cover rounded-xl cursor-zoom-in hover:opacity-90" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm mt-2">อบรมการเขียนโปรแกรม</p></div><div><!-- เปลี่ยนเป็นรูปกิจกรรม 4: images/activity4.jpg -->
+<img src="https://images.unsplash.com/photo-511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80" alt="ค่ายผู้นำเยาวชน" class="lb w-full aspect-video object-cover rounded-xl cursor-zoom-in hover:opacity-90" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm mt-2">ค่ายผู้นำเยาวชน</p></div><div><!-- เปลี่ยนเป็นรูปกิจกรรม 5: images/activity5.jpg -->
+<img src="https://images.unsplash.com/photo-523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="พิธีรับรางวัลนักเรียนเรียนดี" class="lb w-full aspect-video object-cover rounded-xl cursor-zoom-in hover:opacity-90" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm mt-2">พิธีรับรางวัลนักเรียนเรียนดี</p></div><div><!-- เปลี่ยนเป็นรูปกิจกรรม 6: images/activity6.jpg -->
+<img src="https://images.unsplash.com/photo-522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="ติวและแลกเปลี่ยนความรู้กับเพื่อน" class="lb w-full aspect-video object-cover rounded-xl cursor-zoom-in hover:opacity-90" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm mt-2">ติวและแลกเปลี่ยนความรู้กับเพื่อน</p></div></div>
+</section>
+<section class="bg-navy-soft mt-14 py-12"><div class="max-w-6xl mx-auto px-4">
+ <h2 class="font-head font-semibold text-navy text-xl">เกียรติบัตร</h2>
+ <p class="text-sm text-slate-500 mt-1">คลิกที่รูปเพื่อดูภาพขนาดใหญ่</p>
+ <div class="grid gap-6 mt-6 grid-cols-2 lg:grid-cols-4"><div><!-- เปลี่ยนเป็นรูปเกียรติบัตร 1: images/cert1.jpg -->
+<img src="https://images.unsplash.com/photo-450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=80" alt="ชนะเลิศโครงงานวิทยาศาสตร์ ระดับเขตพื้นที่ 2568" class="lb w-full aspect-square object-cover rounded-xl border-4 border-white shadow-md cursor-zoom-in hover:opacity-90" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm mt-2">ชนะเลิศโครงงานวิทยาศาสตร์ ระดับเขตพื้นที่ 2568</p></div><div><!-- เปลี่ยนเป็นรูปเกียรติบัตร 2: images/cert2.jpg -->
+<img src="https://images.unsplash.com/photo-456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80" alt="ผ่านการอบรม Python for Data Analysis" class="lb w-full aspect-square object-cover rounded-xl border-4 border-white shadow-md cursor-zoom-in hover:opacity-90" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm mt-2">ผ่านการอบรม Python for Data Analysis</p></div><div><!-- เปลี่ยนเป็นรูปเกียรติบัตร 3: images/cert3.jpg -->
+<img src="https://images.unsplash.com/photo-434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=80" alt="เกียรติบัตรจิตอาสา 100 ชั่วโมง" class="lb w-full aspect-square object-cover rounded-xl border-4 border-white shadow-md cursor-zoom-in hover:opacity-90" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm mt-2">เกียรติบัตรจิตอาสา 100 ชั่วโมง</p></div><div><!-- เปลี่ยนเป็นรูปเกียรติบัตร 4: images/cert4.jpg -->
+<img src="https://images.unsplash.com/photo-488190211105-8b0e65b80b4e?auto=format&fit=crop&w=700&q=80" alt="เข้ารอบ 10 ทีมสุดท้าย ประกวดภาพยนตร์สั้น" class="lb w-full aspect-square object-cover rounded-xl border-4 border-white shadow-md cursor-zoom-in hover:opacity-90" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/14274e?text=Image'"><p class="text-sm mt-2">เข้ารอบ 10 ทีมสุดท้าย ประกวดภาพยนตร์สั้น</p></div></div>
+</div></section>
+<!-- Lightbox -->
+<div id="lb" class="hidden fixed inset-0 z-50 bg-black/85 flex flex-col items-center justify-center p-4 cursor-zoom-out">
+ <img id="lbImg" src="" alt="" class="max-h-[80vh] max-w-full rounded-lg">
+ <p id="lbCap" class="text-white mt-3 text-sm"></p>
+</div>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy text-slate-300 mt-20">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid gap-6 md:grid-cols-3 text-sm">
+    <div><p class="font-head text-white text-lg">มินทร์ฐิตา ภัทรอัมรานนท์</p><p class="mt-2">นักเรียนชั้น ม.6 โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>เป้าหมาย: คณะวิศวกรรมศาสตร์ สาขาวิศวกรรมคอมพิวเตอร์</p></div>
+    <div><p class="text-white font-medium">เมนู</p><div class="mt-2 flex flex-col gap-1"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">ประวัติ</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม & เกียรติบัตร</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></div></div>
+    <div><p class="text-white font-medium">ติดต่อ</p><p class="mt-2">mintita.s@example.com<br>081-234-5678</p></div>
+  </div>
+  <p class="text-center text-xs py-4 border-t border-white/10">© 2026 มินทร์ฐิตา ภัทรอัมรานนท์ · Portfolio สำหรับ TCAS รอบที่ 1</p>
+</footer>
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('mobileMenu').classList.toggle('hidden'));
+
+const lb=document.getElementById('lb');
+document.querySelectorAll('img.lb').forEach(i=>i.addEventListener('click',()=>{
+  lbImg.src=i.src.replace(/w=\d+/,'w=1600');lbImg.alt=i.alt;lbCap.textContent=i.alt;lb.classList.remove('hidden');
+}));
+lb.addEventListener('click',()=>lb.classList.add('hidden'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.add('hidden')});
+
+</script>
+</body>
+</html>
